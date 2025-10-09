@@ -4,6 +4,7 @@ try:
     num2 = int(input("1️⃣  두 번째 숫자: "))
 except ValueError:
     print("❌ 숫자를 입력하세요 !!")
+    exit() # 에러 시 프로그램 종료
     
 # 더하기 혹은 빼기 입력받기
 mode = input("🧐 더하기 혹은 빼기를 입력하세요 (1: 더하기, 2: 빼기)")
